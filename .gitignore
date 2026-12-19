@@ -1,0 +1,28 @@
+
+# Python virtual environment
+venv/
+venv312/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Dataset
+data/
+
+# Hugging Face cache
+.cache/
+
+# Model weights
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Training outputs
+checkpoints/
+outputs/
+
+# Secrets
+.env
