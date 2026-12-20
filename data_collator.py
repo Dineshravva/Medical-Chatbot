@@ -37,13 +37,14 @@ def collate_batch(features):
         "labels": torch.tensor(labels)
     }
 
-batch = collate_batch([
-    dataset["train"][0],
-    dataset["train"][1]
-])
+if __name__ == "__main__":
+    batch = collate_batch([
+        dataset["train"][0],
+        dataset["train"][1]
+    ])
 
-print("Batch preparation successful!")
-print("Input shape:", batch["input_ids"].shape)
-print("Attention mask shape:", batch["attention_mask"].shape)
-print("Labels shape:", batch["labels"].shape)
-print("Ignored labels:", (batch["labels"] == -100).sum().item())
+    print("Batch preparation successful!")
+    print("Input shape:", batch["input_ids"].shape)
+    print("Attention mask shape:", batch["attention_mask"].shape)
+    print("Labels shape:", batch["labels"].shape)
+    print("Ignored labels:", (batch["labels"] == -100).sum().item())
